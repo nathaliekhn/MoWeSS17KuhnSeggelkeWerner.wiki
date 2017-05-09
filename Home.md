@@ -1,4 +1,4 @@
 # Gruppenmitglieder
-* Nathalie Kuhn
-* Aaron Seggelke
-* Jan Werner
+* Nathalie Kuhn (nathaliekhn)
+* Aaron Seggelke (aaronseg)
+* Jan Werner (jwerner202)
